@@ -15,4 +15,6 @@ WORKDIR /app
 COPY . /app
 RUN yarn install
 
+EXPOSE 8000
+
 CMD ["sh", "run.sh"]
